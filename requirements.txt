@@ -1,0 +1,6 @@
+python-telegram-bot==20.7
+faster-whisper
+deep-translator
+edge-tts
+python-dotenv
+langdetect

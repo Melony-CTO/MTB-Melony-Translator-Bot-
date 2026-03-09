@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.translatorbot</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/miniconda3/bin/python3</string>
+        <string>/Users/jangs/Documents/멜로니_프로그램/2026-03-09 translatorbot/main.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/jangs/Documents/멜로니_프로그램/2026-03-09 translatorbot</string>
+
+    <!-- 서버 시작 시 자동 실행 -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- 크래시 시 자동 재시작 -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- 로그 파일 -->
+    <key>StandardOutPath</key>
+    <string>/Users/jangs/Documents/멜로니_프로그램/2026-03-09 translatorbot/logs/bot.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/jangs/Documents/멜로니_프로그램/2026-03-09 translatorbot/logs/bot_error.log</string>
+
+    <!-- 환경변수 (필요 시) -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    </dict>
+</dict>
+</plist>
