@@ -9,7 +9,7 @@ from config import WHISPER_MODEL
 from faster_whisper import WhisperModel
 
 print(f"[STT] faster-whisper 모델 로딩: {WHISPER_MODEL} ...")
-_model = WhisperModel(WHISPER_MODEL, device="auto", compute_type="float16")
+_model = WhisperModel(WHISPER_MODEL, device="cpu", compute_type="int8")
 print("[STT] 모델 로딩 완료")
 
 
